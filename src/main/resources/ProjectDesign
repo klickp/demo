@@ -1,0 +1,17 @@
+This project is to track chess scores using java spring boot. Using the REST API, you can manage elo ratings. it stores game record with their name, elo, PGN, and tme. This program also avrages out 30 days of elo. 
+
+The base URL is  localhost:8080/api/scores
+
+and the avalible endpoints are GET /api/scores, GET /api/scores/{id}, POST /api/scores, GET /api/scores/current/elo, and GET /api/scores/averageelo30days
+
+the fields i used are id, name, pgn, score, and the timestamp. 
+
+bugs:
+
+I had a lot of problems with importing the right packages and syntax when it came to the controller test like the Json. There were also congifuration issues with xml and i tried to generate fake game values, but i realized that i dont need fake pgn generation in my tests so i just have premade games. 
+
+for the tests, i tried thinking of fault points like when ID doesnt exist or ID is correct. there are multiple data points, and there are specific test cases that are supposed to fail. 
+
+The happy path is that a user inputs all feilds correctly. I also made the Min 0 so that elo shouldnt be able to have a negative value.
+
+my code has pretty good code coverage.
